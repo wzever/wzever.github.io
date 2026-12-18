@@ -25,6 +25,7 @@
   .paper-box .paper-box-image { align-self: center; display: flex; align-items: center; margin-top: auto; margin-bottom: auto; }
   .paper-box .paper-box-image > div { position: relative; display: flex; align-items: center; justify-content: center; width: fit-content; max-width: 100%; }
   .paper-box .paper-box-image img { align-self: center; }
+  .paper-box .paper-box-image img.ml4milp-figure { aspect-ratio: 2.1 / 1; object-fit: fill; }
 }
 </style>
 
@@ -68,14 +69,14 @@
 
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><span class="badge">ICLR 2027</span><img src='https://wzever.github.io/_pages/images/ml4milp_bench.png' alt="ML4MILP-Bench framework with learner, enforcer, and refiner stages" height="300"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><span class="badge">ICLR 2027</span><img class="ml4milp-figure" src='https://wzever.github.io/_pages/images/ml4milp_bench.png' alt="ML4MILP-Bench framework with learner, enforcer, and refiner stages" height="300"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**Unify ML4MILP: Disentangle, Recombine, and Reevaluate to Benchmark Neural Primal Heuristics with Solver-Backed Search**](https://openreview.net/forum?id=sksqZDvupj) [[PDF](https://openreview.net/pdf?id=sksqZDvupj)]
 
 **Wenzheng Pan**, Qing Zeng, [Xintong Jiang](https://jxint001.github.io/), [Jiaxi Liu](https://ecthelionliu.github.io), [Jiale Ma](https://heatingma.github.io/), [Yang Li](https://yangco-le.github.io), Mingquan Feng
 
-We introduce **ML4MILP-Bench**, a modular benchmark for neural primal heuristics in mixed-integer linear programming. By recombining 8 learners, 6 enforcers, and 3 refiners under fixed computational budgets, we isolate how neural predictions, solver-backed completion, and refinement each contribute to solution quality.
+We introduce **ML4MILP-Bench**, a modular benchmark that recombines 8 learners, 6 enforcers, and 3 refiners to measure each stage’s contribution to MILP solution quality.
 </div>
 </div>
 
