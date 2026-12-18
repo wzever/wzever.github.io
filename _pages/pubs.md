@@ -31,17 +31,17 @@
 <div class="publication-stats" aria-label="Publication statistics and venues">
 
 <div class="publication-stat publication-stat--primary">
-<span class="publication-stat-value">10</span>
+<span class="publication-stat-value">12</span>
 <span class="publication-stat-label">Total</span>
 </div>
 
 <div class="publication-stat publication-stat--primary">
-<span class="publication-stat-value">10</span>
+<span class="publication-stat-value">12</span>
 <span class="publication-stat-label">CCF-A</span>
 </div>
 
 <div class="publication-stat publication-stat--primary">
-<span class="publication-stat-value">5</span>
+<span class="publication-stat-value">6</span>
 <span class="publication-stat-label">First Author</span>
 </div>
 
@@ -60,12 +60,34 @@
 <span class="publication-stat-separator" aria-hidden="true"></span>
 
 <span class="publication-tag publication-tag--icml"><strong>3</strong><span>ICML</span></span>
-<span class="publication-tag publication-tag--iclr"><strong>2</strong><span>ICLR</span></span>
+<span class="publication-tag publication-tag--iclr"><strong>4</strong><span>ICLR</span></span>
 <span class="publication-tag publication-tag--neurips"><strong>4</strong><span>NeurIPS</span></span>
 <span class="publication-tag publication-tag--jmlr"><strong>1</strong><span>JMLR</span></span>
 
 </div>
 
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><span class="badge">ICLR 2027</span><img src='https://wzever.github.io/_pages/images/ml4milp_bench.png' alt="ML4MILP-Bench framework with learner, enforcer, and refiner stages" height="300"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Unify ML4MILP: Disentangle, Recombine, and Reevaluate to Benchmark Neural Primal Heuristics with Solver-Backed Search**](https://openreview.net/forum?id=sksqZDvupj) [[PDF](https://openreview.net/pdf?id=sksqZDvupj)]
+
+**Wenzheng Pan**, Qing Zeng, [Xintong Jiang](https://jxint001.github.io/), [Jiaxi Liu](https://ecthelionliu.github.io), [Jiale Ma](https://heatingma.github.io/), [Yang Li](https://yangco-le.github.io), Mingquan Feng
+
+We introduce **ML4MILP-Bench**, a modular benchmark for neural primal heuristics in mixed-integer linear programming. By recombining 8 learners, 6 enforcers, and 3 refiners under fixed computational budgets, we isolate how neural predictions, solver-backed completion, and refinement each contribute to solution quality.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><span class="badge">ICLR 2027</span><img src='https://wzever.github.io/_pages/images/prefixco.png' alt="PrefixCO architecture for prefix encoding, autoregressive decoding, and pointer-based node selection" height="300"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**Scaling Autoregressive Models for Routing-Style Neural Combinatorial Optimization**](https://openreview.net/forum?id=9mWB7cxhKy) [[PDF](https://openreview.net/pdf?id=9mWB7cxhKy)]
+
+Lvda Chen, [Yang Li](https://yangco-le.github.io), Haomin Sun, **Wenzheng Pan**, Tongcheng Zhang, [Junchi Yan](https://thinklab.sjtu.edu.cn)
+
+We propose **PrefixCO**, an autoregressive model that encodes a routing instance once and reuses cached keys and values as it builds a route. This reduces average decoding cost per step from quadratic to linear in the number of nodes. Imitation learning and reward shaping stabilize reinforcement learning on long routes.
+</div>
 </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><span class="badge">NeurIPS 2026 (Oral)</span><img src='https://wzever.github.io/_pages/images/ueco.png' alt="ueco" height="300"></div></div>
